@@ -1,0 +1,448 @@
+{
+  "updated_at": "2026-12-18",
+  "schema_version": "2.0",
+  "disclaimer": "ข้อมูลเพื่อการตัดสินใจของผู้บริโภค ไม่ใช่คำแนะนำการลงทุน ควรตรวจสอบกับเว็บทางการของแต่ละค่ายก่อนตัดสินใจ",
+  "firms": [
+    {
+      "id": "ftmo",
+      "name": "FTMO",
+      "abbr": "FT",
+      "market": "forex",
+      "founded": "2015",
+      "hq": "Czech Republic / Global",
+      "trust_score": 96.4,
+      "trust_grade": "A+",
+      "trust_rank": "1",
+      "verified": true,
+      "updated_at": "2026-12-18",
+      "history": "FTMO ก่อตั้งปี 2015 ที่กรุงปราก สาธารณรัฐเช็ก เป็นหนึ่งใน Prop Firm รุ่นแรกของโลกที่ทำโมเดล Challenge แบบ 2-Step อย่างเป็นระบบ ปัจจุบันมีเทรดเดอร์ทั่วโลกมากกว่า 500,000 คน และมีประวัติการจ่ายเงินที่ยาวนานและโปร่งใสที่สุดในอุตสาหกรรม",
+      "reliability": "คะแนน Trust สูงที่สุดในกลุ่ม Forex Prop Firm (96.4/100) ไม่มีรายงานค้างจ่ายเงินในระดับระบบ โปร่งใสเรื่องกฎและ Spread อย่างไรก็ตาม FTMO ไม่ใช่โบรกเกอร์ที่มีใบอนุญาตกำกับดูแล (ไม่ใช่ MTF/Broker license) การเทรดจึงเป็นเพียง Simulation ใน Evaluation และ Funded Account",
+      "regulation": "ไม่ใช่โบรกเกอร์ที่มีใบอนุญาตกำกับดูแล (Prop Firm Simulation Model)",
+      "plans": [
+        { "name": "Normal 2-Step Challenge", "steps": 2, "target": "10% + 5%", "max_loss": "10% (Static)", "daily_loss": "5%", "dd_type": "Static", "profit_split": "80% (เพิ่มได้ 90%)", "price_from": "$155", "scaling": "$2,000,000", "notes": "แผนยอดนิยม อนุญาตให้ถือข้ามคืน" },
+        { "name": "Swing Challenge", "steps": 2, "target": "10% + 5%", "max_loss": "10% (Static)", "daily_loss": "5%", "dd_type": "Static", "profit_split": "80% (เพิ่มได้ 90%)", "price_from": "$155", "scaling": "$2,000,000", "notes": "สามารถถือข้ามสุดสัปดาห์ได้ ไม่จำกัดเวลา" },
+        { "name": "Aggressive Challenge", "steps": 2, "target": "20% + 10%", "max_loss": "20% (Static)", "daily_loss": "10%", "dd_type": "Static", "profit_split": "80% (เพิ่มได้ 90%)", "price_from": "$155", "scaling": "$2,000,000", "notes": "สำหรับเทรดเดอร์ที่รับความเสี่ยงสูง" }
+      ],
+      "rules": {
+        "consistency": "ไม่มี Consistency Rule ใน Evaluation (มีเฉพาะ Swing/Aggressive บางเงื่อนไข)",
+        "news_trading": "อนุญาตใน Normal แต่ห้ามใน Funded บางช่วงข่าวแรง",
+        "ea_allowed": true,
+        "weekend_holding": "Allowed (Normal) / Required Hold (Swing)",
+        "hedging": "อนุญาต (แต่ต้องไม่เปิดสวนทางในบัญชีเดียว)",
+        "vpn_vps": "อนุญาต",
+        "payout_cycle": "14 วัน (On-demand ครั้งแรก)",
+        "min_payout": "$0",
+        "special": "ห้ามใช้ High-Frequency Trading (HFT) และ Copy Trading ข้ามบุคคล"
+      },
+      "pros": ["ประวัติการจ่ายเงินยาวนานที่สุด", "กฎชัดเจน โปร่งใส", "มีแพลตฟอร์ม MT4/MT5/cTrader", "Scaling ถึง $2M"],
+      "cons": ["ค่าสอบค่อนข้างสูงเมื่อเทียบกับคู่แข่ง", "ห้ามเทรดข่าวใน Funded บางช่วง"],
+      "sources": [
+        { "label": "FTMO Trading Objectives", "url": "https://ftmo.com/en/trading-objectives/" },
+        { "label": "FTMO Pricing", "url": "https://ftmo.com/en/pricing/" }
+      ]
+    },
+    {
+      "id": "the5ers",
+      "name": "The5ers",
+      "abbr": "5E",
+      "market": "forex",
+      "founded": "2016",
+      "hq": "Israel / Global",
+      "trust_score": 94.8,
+      "trust_grade": "A+",
+      "trust_rank": "2",
+      "verified": true,
+      "updated_at": "2026-12-18",
+      "history": "The5ers ก่อตั้งปี 2016 โดยกลุ่มเทรดเดอร์จากอิสราเอล โดดเด่นเรื่อง Profit Split 100% ตั้งแต่ต้น และโมเดล Bootcamp แบบ 3-Step ที่เน้นการสร้างวินัยระยะยาว ไม่จำกัดเวลาในการสอบ",
+      "reliability": "คะแนน Trust 94.8/100 ขึ้นชื่อเรื่องการจ่ายเงินเต็มจำนวน 100% และการสื่อสารกับชุมชนดีมาก มีระบบ Scaling ถึง $4,000,000 และเปิดโอกาสให้เทรดเดอร์เก่าได้อัปเกรดบัญชี",
+      "regulation": "ไม่ใช่โบรกเกอร์ที่มีใบอนุญาตกำกับดูแล",
+      "plans": [
+        { "name": "High Stakes", "steps": 2, "target": "8% + 5%", "max_loss": "8% (Static)", "daily_loss": "4%", "dd_type": "Static", "profit_split": "100%", "price_from": "$195", "scaling": "$4,000,000", "notes": "Profit Split 100% ตั้งแต่ Day 1" },
+        { "name": "Bootcamp", "steps": 3, "target": "6% + 6% + 6%", "max_loss": "10% (Static)", "daily_loss": "5%", "dd_type": "Static", "profit_split": "100%", "price_from": "$95", "scaling": "$4,000,000", "notes": "ไม่จำกัดเวลา เน้นวินัยระยะยาว" },
+        { "name": "Hyper Growth", "steps": 1, "target": "10%", "max_loss": "10% (Static)", "daily_loss": "5%", "dd_type": "Static", "profit_split": "100%", "price_from": "$155", "scaling": "$4,000,000", "notes": "1-Step สำหรับคนที่ต้องการเริ่มเร็ว" }
+      ],
+      "rules": {
+        "consistency": "ไม่มี Consistency Rule",
+        "news_trading": "อนุญาต (ยกเว้นข่าวที่ประกาศในปฏิทินบางรายการ)",
+        "ea_allowed": true,
+        "weekend_holding": "Allowed",
+        "hedging": "อนุญาตในบัญชีแยก",
+        "vpn_vps": "อนุญาต",
+        "payout_cycle": "14 วัน",
+        "min_payout": "$0",
+        "special": "ไม่มีเวลาจำกัดใน Bootcamp และ High Stakes"
+      },
+      "pros": ["Profit Split 100%", "ไม่จำกัดเวลาใน Bootcamp", "Scaling ถึง $4M", "ค่าสอบเริ่มต้นถูก"],
+      "cons": ["จำนวนเฟสใน Bootcamp มาก (3 เฟส)", "แพลตฟอร์มหลักคือ MT5 เท่านั้น"],
+      "sources": [
+        { "label": "The5ers High Stakes", "url": "https://the5ers.com/high-stakes/" },
+        { "label": "The5ers Bootcamp", "url": "https://the5ers.com/bootcamp/" }
+      ]
+    },
+    {
+      "id": "fundednext",
+      "name": "FundedNext",
+      "abbr": "FN",
+      "market": "forex",
+      "founded": "2021",
+      "hq": "UAE / Global",
+      "trust_score": 58.9,
+      "trust_grade": "C+",
+      "trust_rank": "15/30",
+      "verified": false,
+      "updated_at": "2026-12-18",
+      "history": "FundedNext เปิดตัวปี 2021 ในดูไบ สหรัฐอาหรับเอมิเรตส์ เติบโตเร็วมากในเอเชียด้วยแผน Stellar 2-Step และ Stellar 1-Step ที่ราคาเข้าถึงง่าย",
+      "reliability": "คะแนนรวม 58.90/100 (อันดับ 15/30) มีรายงานร้องเรียนซ้ำในหมวด KYC และข้อพิพาทเรื่องกฎ Disciplined Trader Program (ตัดกำไร 50% / 100% / ระงับบัญชี) แต่ Trust Score ในแพลตฟอร์มรีวิวอื่นยังอยู่ที่ประมาณ 4.3/5",
+      "regulation": "ไม่ใช่โบรกเกอร์ที่มีใบอนุญาตกำกับดูแล",
+      "plans": [
+        { "name": "Stellar 2-Step", "steps": 2, "target": "8% + 5%", "max_loss": "10% (Static)", "daily_loss": "5%", "dd_type": "Static", "profit_split": "80% (สูงสุด 95%)", "price_from": "$59", "scaling": "$4,000,000", "notes": "มี Disciplined Trader Program" },
+        { "name": "Stellar 1-Step", "steps": 1, "target": "10%", "max_loss": "6% (Static)", "daily_loss": "3%", "dd_type": "Static", "profit_split": "80% (สูงสุด 95%)", "price_from": "$69", "scaling": "$4,000,000", "notes": "เป้า 10% Max Loss 6%" }
+      ],
+      "rules": {
+        "consistency": "มี Consistency Rule ใน Funded บางโปรแกรม",
+        "news_trading": "มีข้อจำกัดข่าวใน Funded Account",
+        "ea_allowed": true,
+        "weekend_holding": "ขึ้นอยู่กับแผน",
+        "hedging": "ห้าม Hedging ในบัญชีเดียวกัน",
+        "vpn_vps": "อนุญาต",
+        "payout_cycle": "14 วัน",
+        "min_payout": "$0",
+        "special": "Disciplined Trader Program: หากละเมิดกฎบางข้อ ระบบตัด Profit Split 50-100% หรือระงับบัญชี"
+      },
+      "pros": ["ราคาเริ่มต้นถูก ($59)", "Scaling ถึง $4M", "มีแพลตฟอร์มให้เลือกหลายตัว"],
+      "cons": ["มีประวัติร้องเรียนเรื่อง KYC และ Disciplined Program", "กฎค่อนข้างซับซ้อน"],
+      "sources": [
+        { "label": "FundedNext Stellar 2-Step", "url": "https://fundednext.com/challenges/stellar-2-step" },
+        { "label": "FundedNext Stellar 1-Step", "url": "https://fundednext.com/challenges/stellar-1-step" }
+      ]
+    },
+    {
+      "id": "alpha-capital",
+      "name": "Alpha Capital Group",
+      "abbr": "AC",
+      "market": "forex",
+      "founded": "2021",
+      "hq": "United Kingdom",
+      "trust_score": 89.6,
+      "trust_grade": "A",
+      "trust_rank": "4",
+      "verified": true,
+      "updated_at": "2026-12-18",
+      "history": "Alpha Capital Group ก่อตั้งปี 2021 ในสหราชอาณาจักร มีหลายรุ่นให้เลือกตั้งแต่ Alpha One (1-Step), Alpha Pro (2-Step), Alpha Swing, Alpha Three (3-Step) และ Direct funding",
+      "reliability": "คะแนน Trust 89.6/100 มีโครงสร้างบริษัทในสหราชอาณาจักรและทีมสนับสนุนที่ตอบเร็ว แต่มีข้อจำกัดข่าว 2-5 นาทีก่อน/หลังข่าวแรง และห้ามถือข้ามสุดสัปดาห์ใน Qualified Account",
+      "regulation": "จดทะเบียนในสหราชอาณาจักร แต่ไม่ใช่โบรกเกอร์ที่มีใบอนุญาตกำกับดูแล",
+      "plans": [
+        { "name": "Alpha One", "steps": 1, "target": "6% / 10% / 12%", "max_loss": "4-10% (Trailing)", "daily_loss": "3-5%", "dd_type": "Trailing", "profit_split": "80% (สูงสุด 90%)", "price_from": "$119", "scaling": "$2,000,000", "notes": "1-Step Trailing DD" },
+        { "name": "Alpha Pro", "steps": 2, "target": "6% + 6% / 8% + 5% / 10% + 5%", "max_loss": "10% (Static)", "daily_loss": "5%", "dd_type": "Static", "profit_split": "80% (สูงสุด 90%)", "price_from": "$199", "scaling": "$2,000,000", "notes": "2-Step Static DD" },
+        { "name": "Alpha Swing", "steps": 2, "target": "10% + 5%", "max_loss": "10% (Static)", "daily_loss": "5%", "dd_type": "Static", "profit_split": "80% (สูงสุด 90%)", "price_from": "$229", "scaling": "$2,000,000", "notes": "ถือข้ามสุดสัปดาห์ได้" },
+        { "name": "Alpha Three", "steps": 3, "target": "8% + 4% + 4%", "max_loss": "10% (Static)", "daily_loss": "5%", "dd_type": "Static", "profit_split": "80% (สูงสุด 90%)", "price_from": "$139", "scaling": "$2,000,000", "notes": "3-Step เป้ารวม 16%" }
+      ],
+      "rules": {
+        "consistency": "ไม่มี Consistency Rule",
+        "news_trading": "ห้ามเทรด 2-5 นาทีก่อน/หลังข่าวแรง (ขึ้นกับแผน)",
+        "ea_allowed": true,
+        "weekend_holding": "ห้ามใน Qualified Account (ยกเว้น Alpha Swing)",
+        "hedging": "ห้าม Hedging",
+        "vpn_vps": "อนุญาต",
+        "payout_cycle": "14 วัน",
+        "min_payout": "$0",
+        "special": "ห้ามถือข้ามสุดสัปดาห์ใน Qualified Account และมีข้อจำกัดข่าว"
+      },
+      "pros": ["มีหลายรุ่นให้เลือก (1-3 Step)", "แพลตฟอร์มครบ MT4/MT5/cTrader/MatchTrader", "ค่าสอบเริ่มต้นไม่สูง"],
+      "cons": ["ห้ามถือข้ามสุดสัปดาห์ใน Qualified Account", "มีข้อจำกัดข่าว"],
+      "sources": [
+        { "label": "Alpha Capital Challenge", "url": "https://alphacapitalgroup.uk/challenge" }
+      ]
+    },
+    {
+      "id": "funding-pips",
+      "name": "Funding Pips",
+      "abbr": "FP",
+      "market": "forex",
+      "founded": "2022",
+      "hq": "UAE / Global",
+      "trust_score": 85.0,
+      "trust_grade": "A-",
+      "trust_rank": "6",
+      "verified": false,
+      "updated_at": "2026-12-18",
+      "history": "Funding Pips เปิดตัวปี 2022 จุดเด่นคือความยืดหยุ่นของกฎและการปรับปรุงเงื่อนไขบ่อยครั้งเพื่อลดข้อจำกัดที่ไม่จำเป็น เช่น การยกเลิกกฎ Profit Concentration",
+      "reliability": "คะแนน Trust ~85/100 ได้รับความนิยมในกลุ่มเทรดเดอร์ที่ชอบกฎยืดหยุ่น โดยเฉพาะการไม่มีข้อจำกัดการเทรดข่าวใน Evaluation แต่ Daily Loss Limit เป็นสาเหตุหลักที่ทำให้สอบไม่ผ่าน",
+      "regulation": "ไม่ใช่โบรกเกอร์ที่มีใบอนุญาตกำกับดูแล",
+      "plans": [
+        { "name": "2-Step Standard", "steps": 2, "target": "8% + 5%", "max_loss": "10% (Static)", "daily_loss": "5%", "dd_type": "Static", "profit_split": "80% (สูงสุด 100%)", "price_from": "$39", "scaling": "$2,000,000", "notes": "ไม่มีข้อจำกัดข่าวใน Evaluation" },
+        { "name": "1-Step", "steps": 1, "target": "10%", "max_loss": "6% (Static)", "daily_loss": "3%", "dd_type": "Static", "profit_split": "80% (สูงสุด 100%)", "price_from": "$49", "scaling": "$2,000,000", "notes": "1-Step เป้า 10%" },
+        { "name": "Instant Funding", "steps": 0, "target": "N/A", "max_loss": "6% (Static)", "daily_loss": "3%", "dd_type": "Static", "profit_split": "80%", "price_from": "$129", "scaling": "$2,000,000", "notes": "เริ่มเทรดได้ทันที" }
+      ],
+      "rules": {
+        "consistency": "ไม่มี Consistency Rule",
+        "news_trading": "ไม่มีข้อจำกัดข่าวใน Evaluation (มีใน Funded บางเงื่อนไข)",
+        "ea_allowed": true,
+        "weekend_holding": "Allowed",
+        "hedging": "ห้าม Hedging",
+        "vpn_vps": "อนุญาต",
+        "payout_cycle": "14 วัน",
+        "min_payout": "$0",
+        "special": "Daily Loss Limit เป็นกฎที่ทำให้ FAIL มากที่สุด"
+      },
+      "pros": ["ไม่มีข้อจำกัดข่าวใน Evaluation", "ราคาเริ่มต้นถูก ($39)", "แพลตฟอร์มหลากหลาย"],
+      "cons": ["Daily Loss Limit เข้มงวด", "ข้อมูลบางส่วนยังรอการตรวจสอบจากเว็บทางการ"],
+      "sources": [
+        { "label": "Funding Pips Challenge", "url": "https://fundingpips.com/challenge" }
+      ]
+    },
+    {
+      "id": "blueberry-funded",
+      "name": "Blueberry Funded",
+      "abbr": "BF",
+      "market": "forex",
+      "founded": "2023",
+      "hq": "Australia / Global",
+      "trust_score": 84.0,
+      "trust_grade": "A-",
+      "trust_rank": "7",
+      "verified": false,
+      "updated_at": "2026-12-18",
+      "history": "Blueberry Funded อยู่ภายใต้โบรกเกอร์ Blueberry Markets ที่มีใบอนุญาต ASIC, VFSC และ SCB เปิดตัวในฐานะ Prop Firm ที่มีแบ็กกราวด์จากโบรกเกอร์จริง",
+      "reliability": "คะแนน Trust ~84/100 จุดแข็งคือการมีใบอนุญาตของโบรกเกอร์แม่ (ASIC/VFSC/SCB) และมี 7 แผนให้เลือก แต่มีกฎ Risk-per-Trade 1.5% ใน Funded Account และห้ามเทรดข่าว 2 นาที",
+      "regulation": "อยู่ภายใต้ Blueberry Markets (ASIC, VFSC, SCB)",
+      "plans": [
+        { "name": "Prime (2-Step)", "steps": 2, "target": "8% + 5%", "max_loss": "10% (Static)", "daily_loss": "5%", "dd_type": "Static", "profit_split": "80%", "price_from": "$49", "scaling": "$2,000,000", "notes": "แผนมาตรฐาน 2-Step" },
+        { "name": "Rapid (1-Step)", "steps": 1, "target": "5%", "max_loss": "4% (Trailing)", "daily_loss": "3%", "dd_type": "Trailing", "profit_split": "80%", "price_from": "$79", "scaling": "$2,000,000", "notes": "1-Step เป้า 5% DD 4% Trailing" },
+        { "name": "Instant Elite", "steps": 0, "target": "N/A", "max_loss": "6% (Static)", "daily_loss": "3%", "dd_type": "Static", "profit_split": "80%", "price_from": "$129", "scaling": "$2,000,000", "notes": "Instant Funding" }
+      ],
+      "rules": {
+        "consistency": "ไม่มี Consistency Rule ใน 1-Step Challenge",
+        "news_trading": "ห้ามเทรด 2 นาทีก่อน/หลังข่าวแดง",
+        "ea_allowed": true,
+        "weekend_holding": "Allowed",
+        "hedging": "ห้าม Hedging",
+        "vpn_vps": "อนุญาต",
+        "payout_cycle": "14 วัน",
+        "min_payout": "$0",
+        "special": "มีกฎ Risk-per-Trade 1.5% ใน Funded Account"
+      },
+      "pros": ["มีโบรกเกอร์แม่ที่มีใบอนุญาต ASIC/VFSC/SCB", "มี 7 แผนให้เลือก", "ค่าสอบเริ่มต้นถูก"],
+      "cons": ["มี Risk-per-Trade 1.5%", "ห้ามเทรดข่าว 2 นาที"],
+      "sources": [
+        { "label": "Blueberry Funded", "url": "https://blueberryfunded.com/" }
+      ]
+    },
+    {
+      "id": "goat-funded-trader",
+      "name": "Goat Funded Trader",
+      "abbr": "GF",
+      "market": "forex",
+      "founded": "2023",
+      "hq": "Hong Kong / St. Lucia",
+      "trust_score": 70.0,
+      "trust_grade": "B-",
+      "trust_rank": "11",
+      "verified": false,
+      "updated_at": "2026-12-18",
+      "history": "Goat Funded Trader เปิดตัวพฤษภาคม 2023 ภายใต้ Wishes Tower International (ฮ่องกง) และ Goat Funded LTD (เซนต์ลูเซีย) เน้นโปรโมชั่นและ Profit Split สูงสุด 100%",
+      "reliability": "คะแนน Trust ~70/100 มีข้อควรระวัง: Trustpilot ถูกลบรีวิวเนื่องจากผิดแนวทาง และมีค่าธรรมเนียม 3% จากทุกการถอน รวมถึง Goat Guard ที่ตัด Profit Split หากขาดทุนลอยตัว 1%",
+      "regulation": "ไม่ใช่โบรกเกอร์ที่มีใบอนุญาตกำกับดูแล (บริษัทจดทะเบียนฮ่องกง/เซนต์ลูเซีย)",
+      "plans": [
+        { "name": "2-Step GOAT Model", "steps": 2, "target": "8% + 5%", "max_loss": "10% (Static)", "daily_loss": "5%", "dd_type": "Static", "profit_split": "80% (100% เป็น add-on)", "price_from": "$45", "scaling": "$2,000,000", "notes": "มี Goat Guard และค่าธรรมเนียมถอน 3%" },
+        { "name": "Instant Daily", "steps": 0, "target": "N/A", "max_loss": "6% (Static)", "daily_loss": "3%", "dd_type": "Static", "profit_split": "80-100%", "price_from": "$99", "scaling": "$2,000,000", "notes": "Instant Funding" }
+      ],
+      "rules": {
+        "consistency": "มีข้อกำหนดเพิ่มเติมในบางโปรโมชั่น",
+        "news_trading": "ขึ้นอยู่กับแผน",
+        "ea_allowed": true,
+        "weekend_holding": "Allowed",
+        "hedging": "ห้าม Hedging",
+        "vpn_vps": "ห้าม VPN/VPS",
+        "payout_cycle": "14 วัน",
+        "min_payout": "$0",
+        "special": "ค่าธรรมเนียม 3% จากทุกการถอน / Goat Guard ตัด Profit Split หากขาดทุนลอยตัว 1% / Payout cap 6% สำหรับการถอน 2 ครั้งแรก"
+      },
+      "pros": ["ราคาเริ่มต้นถูก", "มี Instant Daily"],
+      "cons": ["ค่าธรรมเนียมถอน 3%", "ห้าม VPN/VPS", "Goat Guard เข้มงวด", "มีประวัติลบรีวิว Trustpilot"],
+      "sources": [
+        { "label": "Goat Funded Trader", "url": "https://goatfundedtrader.com/" }
+      ]
+    },
+    {
+      "id": "topstep",
+      "name": "Topstep",
+      "abbr": "TS",
+      "market": "futures",
+      "founded": "2012",
+      "hq": "United States",
+      "trust_score": 95.0,
+      "trust_grade": "A+",
+      "trust_rank": "1 (Futures)",
+      "verified": true,
+      "updated_at": "2026-12-18",
+      "history": "Topstep ก่อตั้งปี 2012 เป็นค่าย Futures ที่เก่าแก่ที่สุดในตลาด จ่ายเงินให้เทรดเดอร์แล้วมากกว่า $2 พันล้านดอลลาร์ และเป็นผู้นำด้าน Futures Prop Firm ในสหรัฐอเมริกา",
+      "reliability": "คะแนน Trust ~95/100 มีประวัติยาวนานและจ่ายเงินจริงจำนวนมหาศาล อย่างไรก็ตามมีข้อจำกัดประเทศ 13 แห่ง และกฎ Consistency Target 55% (เปลี่ยนจาก 50% ในเดือน ก.ย. 2026)",
+      "regulation": "ดำเนินงานในสหรัฐอเมริกา (ไม่ใช่โบรกเกอร์ Futures ที่มีใบอนุญาตกำกับดูแลโดยตรง)",
+      "plans": [
+        { "name": "Trading Combine", "steps": 1, "target": "6%", "max_loss": "4% (Trailing)", "daily_loss": "ไม่มี (เป็นตัวเลือก)", "dd_type": "Trailing", "profit_split": "90%", "price_from": "$49", "scaling": "$750,000", "notes": "Combine ยอดนิยม 1-Step" },
+        { "name": "Starter Challenge", "steps": 1, "target": "$100", "max_loss": "N/A", "daily_loss": "N/A", "dd_type": "Static", "profit_split": "90%", "price_from": "$10", "scaling": "ไม่สามารถไป Live", "notes": "สำหรับทดลอง ไม่มีทางไป Live Account" }
+      ],
+      "rules": {
+        "consistency": "Consistency Target 55% (เปลี่ยนจาก 50% ใน ก.ย. 2026)",
+        "news_trading": "อนุญาต",
+        "ea_allowed": true,
+        "weekend_holding": "Allowed",
+        "hedging": "อนุญาต",
+        "vpn_vps": "อนุญาต",
+        "payout_cycle": "14 วัน",
+        "min_payout": "$0",
+        "special": "Daily Loss Limit ไม่มี (เป็นตัวเลือกพร้อมส่วนลด) / จำกัดประเทศ 13 แห่ง"
+      },
+      "pros": ["เก่าแก่ที่สุดในกลุ่ม Futures (2012)", "จ่ายเงินแล้ว $2B+", "Profit Split 90%", "แพลตฟอร์ม TopstepX/Tradovate/NinjaTrader"],
+      "cons": ["Consistency Target 55%", "จำกัดประเทศ 13 แห่ง"],
+      "sources": [
+        { "label": "Topstep Pricing", "url": "https://www.topstep.com/pricing/" }
+      ]
+    },
+    {
+      "id": "apex",
+      "name": "Apex Trader Funding",
+      "abbr": "AP",
+      "market": "futures",
+      "founded": "2021",
+      "hq": "United States",
+      "trust_score": 90.0,
+      "trust_grade": "A",
+      "trust_rank": "2 (Futures)",
+      "verified": false,
+      "updated_at": "2026-12-18",
+      "history": "Apex Trader Funding เป็นค่าย Futures รายใหญ่ในสหรัฐอเมริกา มีการเปลี่ยนกฎบ่อยครั้งระหว่าง Legacy Product และ New Product เพื่อปรับปรุงโมเดลการจ่ายเงิน",
+      "reliability": "คะแนน Trust ~90/100 เป็นค่ายใหญ่ที่มีปริมาณการจ่ายเงินสูง แต่มีการเปลี่ยนกฎบ่อยและมีข้อกำหนด Minimum Daily Profit $250 สำหรับ EOD accounts ใหม่",
+      "regulation": "ดำเนินงานในสหรัฐอเมริกา",
+      "plans": [
+        { "name": "Evaluation (New Product)", "steps": 1, "target": "6%", "max_loss": "4-5% (Trailing/EOD)", "daily_loss": "ไม่มี", "dd_type": "Trailing/EOD", "profit_split": "100% ($25k แรก) / 90%", "price_from": "$147", "scaling": "$150,000", "notes": "Consistency 50% / EOD ใหม่มีกฎ $250 Minimum Daily Profit" },
+        { "name": "Evaluation (Legacy)", "steps": 1, "target": "6%", "max_loss": "4-5% (Trailing/EOD)", "daily_loss": "ไม่มี", "dd_type": "Trailing/EOD", "profit_split": "100% ($25k แรก) / 90%", "price_from": "$147", "scaling": "$300,000", "notes": "Consistency 30% / สูงสุด $300K" }
+      ],
+      "rules": {
+        "consistency": "50% (New Product) หรือ 30% (Legacy)",
+        "news_trading": "อนุญาต",
+        "ea_allowed": true,
+        "weekend_holding": "Allowed",
+        "hedging": "อนุญาต",
+        "vpn_vps": "อนุญาต",
+        "payout_cycle": "14 วัน",
+        "min_payout": "$250 (EOD ใหม่)",
+        "special": "ต้องมี 5 วันทำกำไร $250+ ก่อนถอน / New Product Max $150K / Legacy Max $300K"
+      },
+      "pros": ["Profit Split 100% สำหรับ $25k แรก", "Scaling สูง ($300K Legacy)", "แพลตฟอร์ม Tradovate/Rithmic/NinjaTrader"],
+      "cons": ["กฎเปลี่ยนบ่อย", "New Product มีข้อจำกัด $250/วัน"],
+      "sources": [
+        { "label": "Apex Pricing", "url": "https://apextraderfunding.com/pricing/" }
+      ]
+    },
+    {
+      "id": "myfundedfutures",
+      "name": "MyFundedFutures",
+      "abbr": "MF",
+      "market": "futures",
+      "founded": "2023",
+      "hq": "United States",
+      "trust_score": 83.0,
+      "trust_grade": "A-",
+      "trust_rank": "3 (Futures)",
+      "verified": true,
+      "updated_at": "2026-12-18",
+      "history": "MyFundedFutures เป็นค่าย Futures ที่โตเร็วมาก มีปริมาณการจ่ายเงิน tracked สูง ($260.6M) และ Trustpilot 5/5 จากกว่า 22,900 รีวิว เปิดตัวแผน Rapid, Builder, Pro, Flex และ Studio Series",
+      "reliability": "PropScore 83/100, Health Score 79/100, Trustpilot 5/5 (22,908 รีวิว) จุดเด่นคือ $0 Activation Fee และ Daily Payouts",
+      "regulation": "ดำเนินงานในสหรัฐอเมริกา",
+      "plans": [
+        { "name": "Rapid", "steps": 1, "target": "6%", "max_loss": "$1,000 - $4,500 (EOD)", "daily_loss": "Soft DLL", "dd_type": "EOD Trailing", "profit_split": "90%", "price_from": "$80", "scaling": "$150,000", "notes": "$0 Activation Fee / Daily Payouts / ไม่มี Consistency Rule" },
+        { "name": "Builder", "steps": 1, "target": "6%", "max_loss": "EOD", "daily_loss": "Soft DLL", "dd_type": "EOD Trailing", "profit_split": "90%", "price_from": "$80", "scaling": "$150,000", "notes": "Soft Daily Loss Limit" },
+        { "name": "Studio #001/#002", "steps": 1, "target": "6%", "max_loss": "EOD", "daily_loss": "Soft DLL", "dd_type": "EOD", "profit_split": "90%", "price_from": "$125", "scaling": "$150,000", "notes": "เปิดตัว ต.ค. 2026" }
+      ],
+      "rules": {
+        "consistency": "ไม่มี Consistency Rule ใน Rapid",
+        "news_trading": "News Trading Allowed",
+        "ea_allowed": true,
+        "weekend_holding": "Allowed",
+        "hedging": "อนุญาต",
+        "vpn_vps": "อนุญาต",
+        "payout_cycle": "Daily Payouts",
+        "min_payout": "$0",
+        "special": "$0 Activation Fee / EOD Trailing Drawdown"
+      },
+      "pros": ["$0 Activation Fee", "Daily Payouts", "Trustpilot 5/5 (22,908 รีวิว)", "News Trading Allowed"],
+      "cons": ["ข้อมูลบางแผนยังใหม่อยู่ (Studio Series)"],
+      "sources": [
+        { "label": "MyFundedFutures", "url": "https://myfundedfutures.com/" }
+      ]
+    },
+    {
+      "id": "take-profit-trader",
+      "name": "Take Profit Trader",
+      "abbr": "TP",
+      "market": "futures",
+      "founded": "2020",
+      "hq": "United States",
+      "trust_score": 85.0,
+      "trust_grade": "A-",
+      "trust_rank": "4 (Futures)",
+      "verified": true,
+      "updated_at": "2026-12-18",
+      "history": "Take Profit Trader เป็นค่าย Futures ที่ขึ้นชื่อเรื่อง True Daily Payouts ตั้งแต่ Day 1 และมีระบบ PRO Account ที่ให้เทรดเดอร์ถอนเงินได้เร็ว",
+      "reliability": "คะแนน Trust ~85/100 มีระบบ Daily Payouts ที่ชัดเจน Evaluation ใช้เวลา 3 วัน (เปลี่ยนจาก 5 วันใน ส.ค. 2026) และมี Consistency Rule 50%",
+      "regulation": "ดำเนินงานในสหรัฐอเมริกา",
+      "plans": [
+        { "name": "Test (Evaluation)", "steps": 1, "target": "6%", "max_loss": "4% (Trailing)", "daily_loss": "ไม่มี", "dd_type": "Trailing", "profit_split": "90%", "price_from": "$150", "scaling": "ไม่มีการสเกล", "notes": "Evaluation ใช้เวลา 3 วัน" },
+        { "name": "PRO (Funded)", "steps": 0, "target": "N/A", "max_loss": "4% (Trailing)", "daily_loss": "ไม่มี", "dd_type": "Trailing", "profit_split": "90%", "price_from": "ฟรี (ผ่าน Test)", "scaling": "ไม่มีการสเกล", "notes": "True Daily Payouts ตั้งแต่ Day 1" }
+      ],
+      "rules": {
+        "consistency": "Consistency Rule: วันทำกำไรสูงสุดต้องไม่เกิน 50% ของกำไรสุทธิทั้งหมด",
+        "news_trading": "อนุญาต",
+        "ea_allowed": true,
+        "weekend_holding": "Allowed",
+        "hedging": "อนุญาต",
+        "vpn_vps": "อนุญาต",
+        "payout_cycle": "Daily",
+        "min_payout": "$0",
+        "special": "ไม่มี Daily Loss Limit / ไม่มี Scaling Plan"
+      },
+      "pros": ["True Daily Payouts ตั้งแต่ Day 1", "Evaluation ใช้เวลาแค่ 3 วัน", "ไม่มี Daily Loss Limit"],
+      "cons": ["Consistency Rule 50%", "ไม่มี Scaling Plan"],
+      "sources": [
+        { "label": "Take Profit Trader", "url": "https://takeprofittrader.com/" }
+      ]
+    },
+    {
+      "id": "earn2trade",
+      "name": "Earn2Trade",
+      "abbr": "E2T",
+      "market": "futures",
+      "founded": "2018",
+      "hq": "United States",
+      "trust_score": 80.0,
+      "trust_grade": "B+",
+      "trust_rank": "5 (Futures)",
+      "verified": false,
+      "updated_at": "2026-12-18",
+      "history": "Earn2Trade เป็นค่าย Futures ที่เน้นการศึกษา (Education + Evaluation) ก่อตั้งปี 2018 มีหลักสูตรให้เรียนประกอบการสอบ Gauntlet Mini",
+      "reliability": "คะแนน Trust ~80/100 มีการปรับปรุงกฎหลายครั้งในปี 2026 เช่น ยกเลิกกฎ 10 วันขั้นต่ำ (ก.ค. 2026) และยกเลิก Progression Ladder (พ.ย. 2026) ใช้ Contract Limit คงที่แทน",
+      "regulation": "ดำเนินงานในสหรัฐอเมริกา",
+      "plans": [
+        { "name": "Gauntlet Mini", "steps": 1, "target": "6%", "max_loss": "4% (Trailing)", "daily_loss": "นับ PnL + ค่าคอมมิชชัน (5PM-5PM CT)", "dd_type": "Trailing", "profit_split": "80%", "price_from": "$150", "scaling": "$150,000 (Contract Limit คงที่)", "notes": "ไม่จำกัดเวลา / ห้ามถือข้ามคืน" }
+      ],
+      "rules": {
+        "consistency": "ไม่มี Consistency Rule",
+        "news_trading": "อนุญาต",
+        "ea_allowed": true,
+        "weekend_holding": "ห้ามถือข้ามคืน",
+        "hedging": "อนุญาต",
+        "vpn_vps": "อนุญาต",
+        "payout_cycle": "14 วัน",
+        "min_payout": "$0",
+        "special": "ยกเลิกกฎ 10 วันขั้นต่ำ (ก.ค. 2026) / Daily Loss Limit คิดจาก PnL + ค่าคอมมิชชัน (5:00 PM - 5:00 PM CT)"
+      },
+      "pros": ["มีหลักสูตรการศึกษา", "ไม่จำกัดเวลา", "ยกเลิกกฎ 10 วันขั้นต่ำแล้ว"],
+      "cons": ["ห้ามถือข้ามคืน", "Daily Loss Limit รวมค่าคอมมิชชัน", "Profit Split 80%"],
+      "sources": [
+        { "label": "Earn2Trade", "url": "https://www.earn2trade.com/" }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,47 @@
+{
+  "updated_at": "2025-01-15",
+  "disclaimer": "ข้อมูลนี้รวบรวมเพื่อการตัดสินใจของผู้บริโภค ไม่ใช่คำพิพากษา โปรดตรวจสอบแหล่งอ้างอิง",
+  "cases": [
+    {
+      "id": "CASE-2024-001",
+      "title_th": "การขายคืนล่าช้าเกินกำหนด",
+      "title_en": "Delayed redemption beyond terms",
+      "company_ref": "SAMPLE-AMC",
+      "category": "redemption_delay",
+      "severity": "medium",
+      "status": "under_review",
+      "moderation_status": "verified",
+      "loss_estimate_baht": 15000,
+      "reported_count": 12,
+      "timeline": [
+        { "date": "2024-03-01", "event_th": "ผู้ใช้ร้องเรียนครั้งแรก", "event_en": "First complaint filed" },
+        { "date": "2024-03-15", "event_th": "รวบรวมเอกสาร 12 ราย", "event_en": "12 reports collected" },
+        { "date": "2024-04-02", "event_th": "ส่งหนังสือถึงบริษัท", "event_en": "Notice sent to company" }
+      ],
+      "sources": [ { "label": "เอกสารแนบ", "url": "https://example.com/source-1" } ],
+      "verdict_url": null,
+      "created_at": "2024-03-01",
+      "updated_at": "2024-04-02"
+    },
+    {
+      "id": "CASE-2024-002",
+      "title_th": "ข้อพิพาทค่าธรรมเนียมการขายคืน",
+      "title_en": "Redemption fee dispute",
+      "company_ref": "SAMPLE-AMC",
+      "category": "fee_dispute",
+      "severity": "low",
+      "status": "published",
+      "moderation_status": "published",
+      "loss_estimate_baht": 4200,
+      "reported_count": 5,
+      "timeline": [
+        { "date": "2024-05-10", "event_th": "ร้องเรียนครั้งแรก", "event_en": "First complaint" },
+        { "date": "2024-06-20", "event_th": "ได้คำพิพากษา", "event_en": "Verdict received" }
+      ],
+      "sources": [ { "label": "คำพิพากษา", "url": "https://example.com/verdict-2" } ],
+      "verdict_url": "https://example.com/verdict-2",
+      "created_at": "2024-05-10",
+      "updated_at": "2024-06-20"
+    }
+  ]
+}

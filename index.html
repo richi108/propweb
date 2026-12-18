@@ -1,0 +1,241 @@
+<!DOCTYPE html>
+<html lang="th" data-theme="light">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>PROP HUB — คุยเรื่องกองทุนแบบตรงไปตรงมา</title>
+  <link rel="stylesheet" href="./styles.css" />
+  <link rel="stylesheet" href="./challenges.css">
+  <link rel="stylesheet" href="./profile.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="header-inner">
+      <div class="header-left">
+        <a href="#top" class="brand-logo" data-tab="finder">PROP HUB</a>
+        <nav class="main-nav" aria-label="Primary Navigation">
+          <button type="button" data-tab="finder" class="nav-link active">หากองทุน</button>
+          <button type="button" data-tab="profile" class="nav-link">โปรไฟล์ & โปรโมชั่น</button>
+          <button type="button" data-tab="simulator" class="nav-link">จำลองโอกาสผ่าน</button>
+          <button type="button" data-tab="ask" class="nav-link">สอบถามปัญหา</button>
+          <button type="button" data-tab="shutdowns" class="nav-link">กองทุนปิด / เสี่ยงสูง</button>
+          <button type="button" data-tab="guides" class="nav-link">ความรู้ทั่วไป</button>
+        </nav>
+      </div>
+
+      <div class="header-right">
+        <select id="langSelect" class="lang-select" aria-label="Language">
+          <option value="th">TH</option>
+          <option value="en">EN</option>
+          <option value="zh">ZH</option>
+          <option value="ja">JA</option>
+          <option value="ko">KO</option>
+        </select>
+        <button type="button" id="themeBtn" class="mode-btn">BLACK MODE</button>
+      </div>
+    </div>
+  </header>
+
+  <main class="container">
+    <!-- 1. หน้าแรก: เปรียบเทียบกองทุน -->
+    <section id="tab-finder" class="panel active">
+      <div class="hero">
+        <h1>เปรียบเทียบ Prop Firm จากข้อมูลที่ตรวจสอบได้</h1>
+        <p class="muted">ทุกตัวเลขมีวันที่อัปเดตและแหล่งที่มา พร้อมเครื่องมือจำลองโอกาสผ่านและคำนวณความคุ้มค่าก่อนจ่ายค่าสอบ</p>
+        <div id="heroStats" class="stats"></div>
+      </div>
+
+      <h2 class="sec">โปรโมชั่นล่าสุด</h2>
+      <div id="offerStrip" class="offer-strip"></div>
+
+      <h2 class="sec">กองทุนทั้งหมด <span id="resultCount" class="muted sm"></span></h2>
+      <div class="filters">
+        <label>ค้นหาชื่อ<input type="search" id="searchInput" placeholder="เช่น FTMO" /></label>
+        <label>งบค่าสอบสูงสุด (USD)<input type="number" id="maxFeeInput" value="600" min="10" step="any" /></label>
+        <label>ขนาดพอร์ตขั้นต่ำ (USD)<input type="number" id="minSizeInput" value="50000" min="5000" step="any" /></label>
+        <label>Max Drawdown ขั้นต่ำ (%)<input type="number" id="minDdInput" value="4" min="1" max="30" step="any" /></label>
+        <label>ประเภท Drawdown
+          <select id="ddKindFilter"><option value="all">ทั้งหมด</option><option value="static">Static</option><option value="eod">EOD</option><option value="trailing">Trailing</option></select></label>
+        <label>แพลตฟอร์ม<select id="platformFilter"></select></label>
+        <label>เรียงตาม
+          <select id="sortSelect"><option value="trust">Trust Score</option><option value="fee">ค่าสอบต่ำสุด</option><option value="alloc">Max allocation</option><option value="years">อายุแบรนด์</option><option value="name">ชื่อ A-Z</option></select></label>
+        <label class="check"><input type="checkbox" id="promoOnly" /> เฉพาะที่มีโปรโมชั่น</label>
+      </div>
+
+      <div class="tabs-row">
+        <button type="button" class="sub-tab-btn active" data-ftab="best">อันดับแนะนำ</button>
+        <button type="button" class="sub-tab-btn" data-ftab="favs">รายการโปรด (0)</button>
+        <button type="button" class="sub-tab-btn" data-ftab="new">ค่ายใหม่</button>
+        <button type="button" class="sub-tab-btn" data-ftab="all">ทั้งหมด</button>
+      </div>
+      <div class="table-wrap">
+        <table class="firm-table">
+          <thead><tr><th>#</th><th>กองทุน</th><th class="num" title="อายุแบรนด์ (สูงสุด 50) + ตรวจกับเว็บทางการแล้ว (10/30) + รายงานถอนจากชุมชน (สูงสุด 20)">Trust (beta)</th><th>ประเทศ</th><th>อายุ</th><th>แพลตฟอร์ม</th><th class="num">Max alloc</th><th class="num">ค่าสอบเริ่มต้น</th><th>DD</th><th>โปรโมชั่น</th><th></th></tr></thead>
+          <tbody id="firmBody"><tr><td colspan="11" class="muted" style="padding:20px;">กำลังโหลดข้อมูล...</td></tr></tbody>
+        </table>
+      </div>
+      <p class="muted sm">Trust Score เป็นสูตรเบื้องต้น: อายุแบรนด์ (สูงสุด 50) + ตรวจกับเว็บทางการแล้ว (10 หรือ 30) + รายงานการถอนจากชุมชน (สูงสุด 20) ยังไม่ใช่คะแนนรีวิว</p>
+      <div id="comparePanel" style="margin-top:14px;"></div>
+
+      <h2 class="sec">คำถามที่พบบ่อย</h2>
+      <div class="faq">
+        <details><summary>Prop firm สาย Futures คืออะไร</summary><p>บริษัทที่ให้เราจ่ายค่าสอบเพื่อทำตามกฎ (เป้ากำไร, Drawdown, Daily Loss) หากผ่านจะได้บัญชีที่มีสิทธิ์ถอนกำไรตามสัดส่วนที่ค่ายกำหนด ต่างจากโบรกเกอร์ที่ให้เทรดด้วยเงินจริงของเรา</p></details>
+        <details><summary>Static, EOD และ Trailing Drawdown ต่างกันอย่างไร</summary><p>Static ใช้เส้นขาดทุนคงที่ EOD ขยับตามยอดสูงสุดตอนปิดวัน Trailing ขยับตามยอดสูงสุดระหว่างวัน ยิ่งขยับเร็วยิ่งต้องคุมความเสี่ยงต่อไม้ให้เล็กลง ลองใส่ตัวเลขของคุณในหน้าจำลองโอกาสผ่านเพื่อดูผลต่างจริง</p></details>
+        <details><summary>ค่าสอบถูกแปลว่าคุ้มกว่าไหม</summary><p>ไม่เสมอไป ดูค่าสอบ ÷ โอกาสผ่าน และรายได้คาดหวังหลังผ่านร่วมกัน ในหน้าจำลองมีตัวคำนวณ Expected Value และ Break-even Pass Rate ให้</p></details>
+        <details><summary>ข้อมูลในเว็บนี้เชื่อถือได้แค่ไหน</summary><p>ทุกค่ายมีวันที่อัปเดตและสถานะตรวจสอบ ค่ายที่ขึ้นว่า "รอตรวจสอบ" ยังไม่ได้เทียบกับเว็บทางการ กฎและราคาเปลี่ยนได้เสมอ ตรวจเงื่อนไขล่าสุดก่อนจ่ายเงินทุกครั้ง</p></details>
+        <details><summary>เว็บนี้ได้ค่าคอมมิชชันไหม</summary><p>โค้ดส่วนลดบางตัวอาจเป็นลิงก์พันธมิตร ซึ่งไม่ทำให้ราคาที่คุณจ่ายสูงขึ้น และไม่มีผลต่อการเรียงอันดับ</p></details>
+      </div>
+    </section>
+
+    <!-- 2. Prop Firm Pass Simulator -->
+    <section id="tab-simulator" class="panel">
+      <div class="head">
+        <h1>Prop Firm Pass Simulator</h1>
+        <p class="muted">จำลองรอบสอบหลายพันรอบจากสถิติจริง เช็กโอกาสผ่าน ความเสี่ยง Drawdown และ Sensitivity</p>
+      </div>
+
+      <div class="two-col">
+        <form id="simForm" class="box stack-sm">
+          <label>
+            Preset กองทุน
+            <select id="simPreset">
+              <option value="custom">กำหนดเอง (Custom)</option>
+              <option value="ftmo-100k">FTMO 100k (Static / DLL)</option>
+              <option value="topstep-50k">Topstep 50k (Trailing / DLL)</option>
+              <option value="apex-50k">Apex 50k (Trailing)</option>
+            </select>
+          </label>
+          <label>
+            Starting Balance ($)
+            <input type="number" id="simBalance" value="100000" min="1000" step="1000" />
+          </label>
+          <label>
+            Profit Target ($)
+            <input type="number" id="simTargetUsd" value="10000" min="100" step="100" />
+          </label>
+          <label>
+            Max Drawdown ($)
+            <input type="number" id="simMaxDdUsd" value="10000" min="100" step="100" />
+          </label>
+          <label>
+            Daily Loss Limit ($ — 0 = ไม่มี)
+            <input type="number" id="simDailyLoss" value="5000" min="0" step="100" />
+          </label>
+          <label>
+            Duration (วัน)
+            <input type="number" id="simDays" value="30" min="1" max="365" />
+          </label>
+          <label>
+            Drawdown Type
+            <select id="simDdType">
+              <option value="static">Static</option>
+              <option value="trailing">Trailing</option>
+            </select>
+          </label>
+          <hr />
+          <label>
+            Win Rate (%)
+            <input type="number" id="simWinRate" value="50" min="1" max="99" step="1" />
+          </label>
+         <label>
+            Avg Win ($)
+            <input type="number" id="simAvgWin" value="600" min="0" step="any" />
+          </label>
+          <label>
+            Avg Loss ($)
+            <input type="number" id="simAvgLoss" value="400" min="0" step="any" />
+          </label>
+          <label>
+            Trades / Day
+            <input type="number" id="simTradesPerDay" value="3" min="0.5" max="50" step="0.5" />
+          </label>
+          <label>
+            Trade Size Variance (0 = คงที่, 0.5 = ทั่วไป, 1.0 = แกว่งสูง)
+            <input type="number" id="simVariance" value="0.5" min="0" max="2" step="0.1" />
+          </label>
+          <label>
+            จำนวนรอบจำลอง (Iterations)
+            <input type="number" id="simIterations" value="3000" min="500" max="10000" step="500" />
+          </label>
+          <hr />
+          <label>ค่าสอบ / ครั้ง ($)<input type="number" id="simFee" value="150" min="0" step="any" /></label>
+          <label>รายได้คาดหวังหลังผ่าน ($)<input type="number" id="simPayout" value="1500" min="0" step="any" /></label>
+          <button type="submit" class="solid">Run Simulation</button>
+        </form>
+
+        <div class="stack">
+          <div id="simOutput" class="box"></div>
+
+          <div class="box">
+            <div class="row-top" style="margin-bottom: 8px; align-items: center;">
+              <strong style="font-size: 0.9rem;">SAMPLE EQUITY CURVES (50 OF <span id="curveTotalLabel">3,000</span>)</strong>
+              <span class="muted" style="font-size: 0.78rem;">เส้นทึบ = Pass · เส้นจาง = Fail/Timeout</span>
+            </div>
+            <div class="chart-wrap">
+              <canvas id="mcCanvas" style="width: 100%; height: 290px;"></canvas>
+            </div>
+          </div>
+
+          <div id="simSensitivity" class="box"></div>
+        </div>
+      </div>
+    </section>
+<!-- 6. หน้าแนะนำกองทุนล้วนๆ + ประวัติ + โปรโมชั่น (Prop Firm Match Style) -->
+    <section id="tab-profile" class="panel">
+      <div class="row-top" style="margin-bottom: 16px; align-items: center;">
+        <button type="button" id="backToFinderBtn" class="outline-btn">← กลับหน้าหากองทุน</button>
+        <select id="profileFirmSelect" aria-label="เลือกกองทุนเพื่อดูรายละเอียด"></select>
+      </div>
+
+      <div id="profileContainer" class="stack"></div>
+    </section>
+    <!-- สอบถามปัญหากองทุน -->
+    <section id="tab-ask" class="panel">
+      <div class="head">
+        <h1>สอบถามปัญหากองทุน</h1>
+        <p class="muted">สงสัยกฎข้อไหน ถอนติดขัดตรงไหน หรืออยากเช็กก่อนจ่ายเงิน โพสต์ถามไว้ในนี้ได้</p>
+      </div>
+
+      <form id="askForm" class="box stack-sm" style="margin-bottom: 16px;">
+        <label>
+          ชื่อกองทุน
+          <input type="text" id="askFirm" placeholder="เช่น FTMO, Topstep, The5ers" required />
+        </label>
+        <label>
+          คำถามหรือปัญหาที่เจอ
+          <textarea id="askText" rows="3" placeholder="พิมพ์คำถามแบบตรงไปตรงมา..." required></textarea>
+        </label>
+        <button type="submit" class="solid">ส่งคำถาม</button>
+      </form>
+
+      <div id="askList" class="stack"></div>
+    </section>
+
+    <!-- กองทุนปิด / เสี่ยงสูง -->
+    <section id="tab-shutdowns" class="panel">
+      <div class="head">
+        <h1>ประจานกองทุนปิด / หยุดจ่าย / ปัญหาหนัก</h1>
+        <p class="muted">รวมรายชื่อกองทุนที่ปิดเว็บ หยุดถอน หรือเปลี่ยนกติกาจนคนเสียหาย เอาไว้เตือนกันก่อนเสียตังค์</p>
+      </div>
+
+      <div id="shutdownList" class="stack"></div>
+    </section>
+
+    <!-- 5. ให้ความรู้ทั่วไป -->
+    <section id="tab-guides" class="panel">
+      <div class="head">
+        <h1>ความรู้ทั่วไปเรื่องกองทุน</h1>
+        <p class="muted">สรุปเรื่องพื้นฐานที่คนสอบกองทุนควรรู้ อ่านสั้นๆ ย่อยง่าย ไม่ต้องใช้ศัพท์ยาก</p>
+      </div>
+
+      <div id="guideList" class="stack"></div>
+    </section>
+  </main>
+
+  <div id="toast" class="toast" role="status"></div>
+<script src="./finder.js"></script>
+<script src="./challenges.js"></script>
+<script src="./profile.js"></script>
+<script src="./app.js"></script>
+</body>
+</html>

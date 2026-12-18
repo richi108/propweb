@@ -1,0 +1,82 @@
+{
+  "updated_at": "2025-01-15",
+  "schema_version": "1.0",
+  "funds": [
+    {
+      "id": "FUND-001",
+      "name_th": "กองทุนเปิด ตัวอย่าง หุ้นไทย",
+      "name_en": "Sample Thai Equity Fund",
+      "abbr": "SAMPLE-EQ",
+      "company": "บริษัท ตัวอย่าง จำกัด",
+      "category": "equity",
+      "risk_level": 5,
+      "scores": { "reliability": 8.2, "value": 7.5, "liquidity": 9.0, "scalability": 8.0 },
+      "metrics": {
+        "expense_ratio": 1.25,
+        "nav_1y": 12.4,
+        "nav_3y": 28.6,
+        "aum_million": 4500,
+        "min_invest": 1000,
+        "redemption_days": 2
+      },
+      "updated_at": "2025-01-15"
+    },
+    {
+      "id": "FUND-002",
+      "name_th": "กองทุนเปิด ตัวอย่าง ตราสารหนี้ระยะสั้น",
+      "name_en": "Sample Short-Term Bond Fund",
+      "abbr": "SAMPLE-BOND",
+      "company": "บริษัท ตัวอย่าง จำกัด",
+      "category": "bond",
+      "risk_level": 2,
+      "scores": { "reliability": 9.1, "value": 8.4, "liquidity": 9.5, "scalability": 9.0 },
+      "metrics": {
+        "expense_ratio": 0.45,
+        "nav_1y": 2.8,
+        "nav_3y": 7.2,
+        "aum_million": 12000,
+        "min_invest": 500,
+        "redemption_days": 1
+      },
+      "updated_at": "2025-01-15"
+    },
+    {
+      "id": "FUND-003",
+      "name_th": "กองทุนเปิด ตัวอย่าง หุ้นต่างประเทศ",
+      "name_en": "Sample Global Equity Fund",
+      "abbr": "SAMPLE-GLB",
+      "company": "บริษัท ตัวอย่าง จำกัด",
+      "category": "equity",
+      "risk_level": 6,
+      "scores": { "reliability": 7.8, "value": 6.9, "liquidity": 6.5, "scalability": 7.2 },
+      "metrics": {
+        "expense_ratio": 1.80,
+        "nav_1y": 18.2,
+        "nav_3y": 35.1,
+        "aum_million": 2800,
+        "min_invest": 1000,
+        "redemption_days": 4
+      },
+      "updated_at": "2025-01-15"
+    },
+    {
+      "id": "FUND-004",
+      "name_th": "กองทุนเปิด ตัวอย่าง ตลาดเงิน",
+      "name_en": "Sample Money Market Fund",
+      "abbr": "SAMPLE-MM",
+      "company": "บริษัท ตัวอย่าง จำกัด",
+      "category": "money",
+      "risk_level": 1,
+      "scores": { "reliability": 9.5, "value": 9.2, "liquidity": 9.8, "scalability": 9.5 },
+      "metrics": {
+        "expense_ratio": 0.25,
+        "nav_1y": 1.9,
+        "nav_3y": 5.1,
+        "aum_million": 25000,
+        "min_invest": 100,
+        "redemption_days": 1
+      },
+      "updated_at": "2025-01-15"
+    }
+  ]
+}

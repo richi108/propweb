@@ -1,0 +1,219 @@
+/* =========================================================
+   FIRM PROFILE — Swiss Monochrome + Data Dense
+   ========================================================= */
+.pf-wrap {
+  max-width: 1180px;
+  margin: 0 auto;
+  padding: 24px 16px 64px;
+  color: var(--text-primary, #111111);
+}
+
+/* Header */
+.pf-header {
+  border: 1px solid var(--border-strong, #111111);
+  background: var(--bg-card, #FFFFFF);
+  border-radius: 4px;
+  padding: 20px;
+  display: grid;
+  grid-template-columns: 1fr auto;
+  gap: 16px;
+  margin-bottom: 16px;
+}
+.pf-title-row {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  flex-wrap: wrap;
+}
+.pf-abbr {
+  width: 40px; height: 40px;
+  display: inline-flex; align-items: center; justify-content: center;
+  background: var(--accent-bg, #111111);
+  color: var(--accent-text, #FFFFFF);
+  font-family: "IBM Plex Mono", monospace;
+  font-weight: 700; font-size: 13px;
+  border-radius: 3px;
+}
+.pf-name { font-size: 24px; font-weight: 700; letter-spacing: -0.02em; }
+.pf-sub {
+  font-size: 12px;
+  color: var(--text-secondary, #666666);
+  margin-top: 4px;
+  display: flex; flex-wrap: wrap; gap: 8px; align-items: center;
+}
+.pf-tag {
+  display: inline-block;
+  padding: 2px 8px;
+  font-size: 10px;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  border: 1px solid var(--border-hairline, #DDDDDD);
+  border-radius: 999px;
+}
+.pf-tag.ok { background: var(--accent-bg, #111111); color: var(--accent-text, #FFFFFF); border-color: var(--accent-bg, #111111); }
+.pf-tag.warn { color: #8A5A00; border-color: #8A5A00; }
+
+.pf-trust {
+  text-align: right;
+  display: flex; flex-direction: column; justify-content: center;
+}
+.pf-trust-score {
+  font-family: "IBM Plex Mono", monospace;
+  font-size: 32px;
+  font-weight: 700;
+  line-height: 1;
+}
+.pf-trust-label {
+  font-size: 10px; text-transform: uppercase; letter-spacing: 0.1em;
+  color: var(--text-secondary, #666666);
+  margin-top: 4px;
+}
+
+/* Stat strip */
+.pf-stat-strip {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  border: 1px solid var(--border-hairline, #DDDDDD);
+  border-radius: 4px;
+  background: var(--bg-card, #FFFFFF);
+  margin-bottom: 16px;
+  overflow: hidden;
+}
+.pf-stat {
+  padding: 12px 14px;
+  border-right: 1px solid var(--border-hairline, #DDDDDD);
+}
+.pf-stat:last-child { border-right: none; }
+.pf-stat span {
+  display: block;
+  font-size: 10px; text-transform: uppercase; letter-spacing: 0.08em;
+  color: var(--text-secondary, #666666);
+  margin-bottom: 3px;
+}
+.pf-stat strong {
+  font-family: "IBM Plex Mono", monospace;
+  font-size: 13px;
+  font-weight: 600;
+}
+
+/* Sections */
+.pf-section {
+  border: 1px solid var(--border-hairline, #DDDDDD);
+  border-radius: 4px;
+  background: var(--bg-card, #FFFFFF);
+  margin-bottom: 16px;
+  overflow: hidden;
+}
+.pf-section-head {
+  padding: 10px 14px;
+  background: var(--bg-subtle, #FAFAFA);
+  border-bottom: 1px solid var(--border-hairline, #DDDDDD);
+  display: flex; align-items: center; justify-content: space-between;
+}
+.pf-section-head h3 {
+  font-size: 11px; font-weight: 600;
+  text-transform: uppercase; letter-spacing: 0.1em;
+  color: var(--text-secondary, #666666);
+  margin: 0;
+}
+.pf-section-body { padding: 14px; font-size: 13px; line-height: 1.6; }
+
+/* Plans table */
+.pf-plans-table {
+  width: 100%; border-collapse: collapse; font-size: 12.5px;
+}
+.pf-plans-table th, .pf-plans-table td {
+  padding: 9px 10px;
+  border-bottom: 1px solid var(--border-hairline, #DDDDDD);
+  text-align: left;
+  vertical-align: top;
+}
+.pf-plans-table thead th {
+  font-size: 10px; text-transform: uppercase; letter-spacing: 0.08em;
+  color: var(--text-secondary, #666666);
+  background: var(--bg-subtle, #FAFAFA);
+  white-space: nowrap;
+}
+.pf-plans-table tbody tr:last-child td { border-bottom: none; }
+.pf-num { font-family: "IBM Plex Mono", monospace; font-variant-numeric: tabular-nums; }
+.pf-plan-name { font-weight: 600; }
+
+/* Rules grid */
+.pf-rules-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 1px;
+  background: var(--border-hairline, #DDDDDD);
+}
+.pf-rule {
+  background: var(--bg-card, #FFFFFF);
+  padding: 10px 14px;
+}
+.pf-rule span {
+  display: block;
+  font-size: 10px; text-transform: uppercase; letter-spacing: 0.08em;
+  color: var(--text-secondary, #666666);
+  margin-bottom: 3px;
+}
+.pf-rule strong {
+  font-size: 12.5px;
+  font-weight: 500;
+}
+
+/* Pros / Cons */
+.pf-two-col {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 16px;
+}
+.pf-list { margin: 0; padding-left: 16px; font-size: 12.5px; line-height: 1.7; }
+.pf-list.pros li::marker { content: "+ "; font-weight: 700; }
+.pf-list.cons li::marker { content: "− "; font-weight: 700; }
+
+/* Actions */
+.pf-actions {
+  display: flex; flex-wrap: wrap; gap: 8px; justify-content: flex-end;
+}
+.pf-btn {
+  padding: 8px 14px;
+  font-size: 12px; font-weight: 600;
+  border: 1px solid var(--border-strong, #111111);
+  background: transparent;
+  color: var(--text-primary, #111111);
+  border-radius: 3px;
+  cursor: pointer;
+  transition: background .15s, color .15s;
+}
+.pf-btn:hover {
+  background: var(--accent-bg, #111111);
+  color: var(--accent-text, #FFFFFF);
+}
+.pf-btn.primary {
+  background: var(--accent-bg, #111111);
+  color: var(--accent-text, #FFFFFF);
+}
+
+/* Disclaimer */
+.pf-disclaimer {
+  font-size: 11px;
+  color: var(--text-secondary, #666666);
+  border-left: 3px solid var(--border-strong, #111111);
+  padding: 6px 12px;
+  margin-top: 12px;
+}
+
+@media (max-width: 760px) {
+  .pf-header { grid-template-columns: 1fr; }
+  .pf-trust { text-align: left; }
+  .pf-stat-strip { grid-template-columns: repeat(2, 1fr); }
+  .pf-stat:nth-child(2) { border-right: none; }
+  .pf-stat:nth-child(1), .pf-stat:nth-child(2) {
+    border-bottom: 1px solid var(--border-hairline, #DDDDDD);
+  }
+  .pf-rules-grid, .pf-two-col { grid-template-columns: 1fr; }
+}
+.pf-wrap { overflow-x: hidden; }
+.pf-section-body { overflow-x: auto; }
+.pf-plans-table td:last-child,
+.pf-plans-table th:last-child { padding-right: 12px; }
+.pf-btn { white-space: nowrap; }
